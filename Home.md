@@ -1,3 +1,1 @@
-Welcome to the concepts-and-terminology-wg wiki!
-
-[Foo](Glossary-Entry-Template)
+This wiki contains instructions for groups that want to build glossaries and do other terminology work. For a wiki that tracks the actual business of our working group, please see [our Confluence wiki](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700) instead.
